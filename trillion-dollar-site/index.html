@@ -1033,8 +1033,16 @@ h1.bubble .grad{filter:drop-shadow(1px 1px 0 rgba(0,0,0,.25))}
  </div>
 </section>
 
-<footer>
+<footer id="footer">
  <div class="wrap">
+  <div class="million" id="million">
+   <div class="million-kicker">Ch.10 · The Million Making</div>
+   <div class="million-num" id="millionNum">$0</div>
+   <div class="million-sub">the cast walked, snuck, pitched and audited their way here — <b>one million dollars</b>, made entirely of scroll.</div>
+   <div class="million-row">
+    <span>🐕 Doge Prime — dreamed it</span><span>🎩 Sir Woofs-a-Lot — funded it</span><span>🎀 Doge-chan — shipped it</span><span>🚀 Moon Doge — exited it</span><span>👵 Grandma Doge — audited it</span><span>📱 Chad Doge — posted it</span>
+   </div>
+  </div>
   <svg class="doge-mini" viewBox="0 0 320 300" aria-hidden="true">
    <path d="M62 96 L74 26 L128 74 Z" fill="#d9862f"/><path d="M258 96 L246 26 L192 74 Z" fill="#d9862f"/>
    <ellipse cx="160" cy="158" rx="104" ry="96" fill="#e59a3f"/>
@@ -1294,6 +1302,134 @@ h1.bubble .grad{filter:drop-shadow(1px 1px 0 rgba(0,0,0,.25))}
    caps[0].classList.add('on');
   }
  })();
+})();
+</script>
+
+<style>
+/* ---------- SCROLL STORY: hero → footer ---------- */
+#storyBuddy{position:fixed;left:0;bottom:14px;width:74px;height:74px;z-index:60;pointer-events:none;will-change:transform}
+#storyBuddy svg{width:100%;height:100%;display:block;filter:drop-shadow(0 6px 14px rgba(0,0,0,.6))}
+#storyBuddy .bLeg{transform-box:fill-box;transform-origin:50% 8%}
+#storyBuddy.walking .bLeg.a{animation:bWalk .38s linear infinite}
+#storyBuddy.walking .bLeg.b{animation:bWalk .38s linear infinite reverse}
+#storyBuddy.walking .bBody{animation:bBob .38s ease-in-out infinite}
+@keyframes bWalk{50%{transform:rotate(16deg)}}
+@keyframes bBob{50%{transform:translateY(-3px)}}
+#storyBuddy.flip{transform:scaleX(-1)}
+#storyCap{position:fixed;left:0;bottom:96px;z-index:60;pointer-events:none;opacity:0;transform:translateY(10px);transition:opacity .35s,transform .35s;font-family:var(--comic);font-weight:700;background:#fff;color:#111;border:3px solid #000;box-shadow:5px 5px 0 #000;padding:7px 14px;border-radius:12px;font-size:.92rem;max-width:min(78vw,420px)}
+#storyCap.on{opacity:1;transform:translateY(0)}
+#storyCap b{color:#c47a00}
+#storyCap .ch{display:inline-block;background:#e63946;color:#fff;font-size:.68rem;padding:1px 8px;border-radius:999px;margin-right:6px;transform:rotate(-2deg)}
+@media(max-width:820px){#storyBuddy{width:54px;height:54px;bottom:10px}#storyCap{bottom:70px;font-size:.82rem}}
+@media(prefers-reduced-motion:reduce){#storyBuddy .bLeg,#storyBuddy .bBody{animation:none!important}}
+/* ---------- FINALE: THE MILLION MAKING ---------- */
+.million{max-width:760px;margin:0 auto 30px;background:#fff;color:#111;border:3px solid #000;box-shadow:8px 8px 0 #000;border-radius:16px;padding:22px 20px;transform:rotate(-.8deg);position:relative;overflow:hidden}
+.million::before{content:"";position:absolute;inset:0;background-image:radial-gradient(#00000014 1.4px,transparent 1.4px);background-size:9px 9px;pointer-events:none}
+.million-kicker{display:inline-block;background:#e63946;color:#fff;font-family:var(--comic);font-weight:700;font-size:.78rem;padding:3px 12px;border-radius:999px;border:2px solid #000;transform:rotate(-2deg);margin-bottom:10px}
+.million-num{font-family:var(--comic);font-weight:700;font-size:clamp(2rem,8vw,3.6rem);line-height:1;color:#c47a00;text-shadow:3px 3px 0 #000;letter-spacing:-.02em}
+.million-sub{color:#3a2a12;font-size:.9rem;margin-top:8px}
+.million-sub b{color:#c47a00}
+.million-row{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:14px}
+.million-row span{font-family:var(--comic);font-size:.72rem;background:#ffe9b8;border:2px solid #000;border-radius:999px;padding:2px 9px}
+.million.pop{animation:mPop .5s ease}
+@keyframes mPop{50%{transform:rotate(.8deg) scale(1.03)}}
+</style>
+
+<div id="storyBuddy" aria-hidden="true">
+ <svg viewBox="0 0 100 100">
+  <ellipse cx="50" cy="92" rx="24" ry="5" fill="rgba(0,0,0,.45)"/>
+  <g class="bBody">
+   <g class="bLeg a"><rect x="36" y="66" width="11" height="24" rx="5" fill="#d9862f" stroke="#241000" stroke-width="3"/></g>
+   <g class="bLeg b"><rect x="53" y="66" width="11" height="24" rx="5" fill="#f7b45a" stroke="#241000" stroke-width="3"/></g>
+   <ellipse cx="50" cy="52" rx="24" ry="19" fill="url(#fur)" stroke="#241000" stroke-width="3"/>
+   <path d="M28 40 L22 24 L40 32 Z" fill="#f7b45a" stroke="#241000" stroke-width="3" stroke-linejoin="round"/>
+   <path d="M72 40 L78 24 L60 32 Z" fill="#f7b45a" stroke="#241000" stroke-width="3" stroke-linejoin="round"/>
+   <ellipse cx="50" cy="34" rx="21" ry="17" fill="url(#furLight)" stroke="#241000" stroke-width="3"/>
+   <rect x="34" y="26" width="13" height="9" rx="4" fill="url(#lens)" stroke="#241000" stroke-width="2.5"/>
+   <rect x="53" y="26" width="13" height="9" rx="4" fill="url(#lens)" stroke="#241000" stroke-width="2.5"/>
+   <path d="M47 30 h6" stroke="#241000" stroke-width="2.5"/>
+   <ellipse cx="50" cy="40" rx="4" ry="3" fill="#241000"/>
+   <path d="M44 46 q6 5 12 0" stroke="#241000" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+   <path d="M26 52 q-8 6 -4 14" stroke="#241000" stroke-width="3" fill="none" stroke-linecap="round"/>
+   <path d="M74 52 q8 6 4 14" stroke="#241000" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+ </svg>
+</div>
+<div id="storyCap" role="status"></div>
+
+<script>
+/* ---- SCROLL STORY ARC: hero → footer, the six doges build the million ---- */
+(function(){
+ var buddy=document.getElementById('storyBuddy'),cap=document.getElementById('storyCap');
+ if(!buddy||!cap) return;
+ var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+ var CHAPTERS=[
+  ['hero','Ch.1 · Doge Prime dreams big: <b>"much revenue, very trillion."</b>'],
+  ['escape','Ch.2 · He sneaks past the auditors. <b>very stealth.</b>'],
+  ['play','Ch.3 · Doge-chan the intern collects coins in the playground. <b>such hustle.</b>'],
+  ['memes','Ch.4 · Chad Doge posts the lore. <b>many believer.</b>'],
+  ['cast','Ch.5 · The whole cast assembles: VC, auditor, moon doge. <b>very team.</b>'],
+  ['story','Ch.6 · Sir Woofs-a-Lot wires the raise. <b>such funding.</b>'],
+  ['pricing','Ch.7 · Grandma Doge audits the tiers. <b>much legit.</b>'],
+  ['proof','Ch.8 · The believers pile in. <b>wow.</b>'],
+  ['faq','Ch.9 · Questions asked. Answers dodged. <b>very roadmap.</b>'],
+  ['footer','Ch.10 · THE MILLION MAKING. <b>KA-CHING!</b> …(it was never real. much disclaimer.)']
+ ];
+ var sections=CHAPTERS.map(function(c){return document.getElementById(c[0])});
+ var current=-1,finaleDone=false,lastY=window.scrollY,walkTimer=null;
+ function setCap(i){
+  cap.innerHTML='<span class="ch">'+CHAPTERS[i][1].split(' · ')[0]+'</span>'+CHAPTERS[i][1].split(' · ')[1];
+  cap.classList.add('on');
+ }
+ function finale(){
+  if(finaleDone) return; finaleDone=true;
+  var r=buddy.getBoundingClientRect();
+  for(var k=0;k<6;k++)(function(k){
+   setTimeout(function(){
+    var p=document.createElement('div');p.className='pop';
+    p.textContent=['KA-CHING!','MILLION!','WOW!','MOON!','$1M!','SUCH RICH!'][k];
+    p.style.position='fixed';p.style.zIndex='99';
+    p.style.left=(r.left+Math.random()*120-20)+'px';p.style.top=(r.top-40-Math.random()*60)+'px';
+    document.body.appendChild(p);setTimeout(function(){p.remove()},1000);
+   },k*180);
+  })(k);
+ }
+ function update(){
+  var y=window.scrollY,doc=document.documentElement;
+  var max=Math.max(1,doc.scrollHeight-window.innerHeight);
+  var prog=Math.min(1,y/max);
+  /* buddy strolls across the bottom as the page advances */
+  var x=30+prog*(window.innerWidth-140);
+  var dir=y>=lastY?1:-1; lastY=y;
+  buddy.style.transform='translateX('+x+'px)'+(dir<0?' scaleX(-1)':'');
+  buddy.classList.toggle('flip',dir<0);
+  if(!reduce){
+   buddy.classList.add('walking');
+   clearTimeout(walkTimer);walkTimer=setTimeout(function(){buddy.classList.remove('walking')},260);
+  }
+  /* chapter detection: nearest section whose top has passed mid-viewport */
+  var mid=window.innerHeight*0.55,best=-1;
+  for(var i=0;i<sections.length;i++){
+   var s=sections[i];if(!s) continue;
+   var r=s.getBoundingClientRect();
+   if(r.top<=mid) best=i;
+  }
+  if(best!==current){current=best;if(best>=0)setCap(best);}
+  if(best===CHAPTERS.length-1) finale();
+  /* the million counter fills as you approach the footer */
+  var mEl=document.getElementById('millionNum'),mBox=document.getElementById('million');
+  if(mEl&&mBox){
+   var mr=mBox.getBoundingClientRect();
+   var mp=Math.max(0,Math.min(1,(window.innerHeight-mr.top)/(window.innerHeight*0.85)));
+   mEl.textContent='$'+Math.floor(mp*1000000).toLocaleString('en-US');
+   if(mp>=0.999&&!mBox.dataset.done){mBox.dataset.done='1';mBox.classList.add('pop');}
+  }
+ }
+ var ticking=false;
+ function onScroll(){if(!ticking){ticking=true;requestAnimationFrame(function(){ticking=false;update()})}}
+ window.addEventListener('scroll',onScroll,{passive:true});
+ window.addEventListener('resize',onScroll);
+ update();
 })();
 </script>
 </body>
